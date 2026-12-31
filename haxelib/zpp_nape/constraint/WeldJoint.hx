@@ -1422,7 +1422,7 @@ class ZPP_WeldJoint extends ZPP_Constraint{
                 };
             }
         };
-        ZPP_Math.clamp2(Jz,0.25);
+        Jz=ZPP_Math.clamp2(Jz,0.25);
         {
             var det=(Ka*(Kd*Kf-Ke*Ke)+Kb*(Kc*Ke-Kb*Kf)+Kc*(Kb*Ke-Kc*Kd));
             if((det!=det))Jx=Jy=Jz=0;

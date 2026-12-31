@@ -204,7 +204,8 @@ class ZPP_Compound extends ZPP_Interactor{
             while(!bodies.empty()){
                 var b=bodies.pop_unsafe();
                 {
-                    if((b.compound=compound)!=null)compound.bodies.add(b);
+                    b.compound=null;
+                    if(compound!=null)compound.bodies.add(b);
                     else if(space!=null)space.bodies.add(b);
                     if(space!=null)space.freshInteractorType(b);
                 };
@@ -214,7 +215,8 @@ class ZPP_Compound extends ZPP_Interactor{
             while(!constraints.empty()){
                 var c=constraints.pop_unsafe();
                 {
-                    if((c.compound=compound)!=null)compound.constraints.add(c);
+                    c.compound=null;
+                    if(compound!=null)compound.constraints.add(c);
                     else if(space!=null)space.constraints.add(c);
                 };
             }
@@ -223,7 +225,8 @@ class ZPP_Compound extends ZPP_Interactor{
             while(!compounds.empty()){
                 var c=compounds.pop_unsafe();
                 {
-                    if((c.compound=compound)!=null)compound.compounds.add(c);
+                    c.compound=null;
+                    if(compound!=null)compound.compounds.add(c);
                     else if(space!=null)space.compounds.add(c);
                     if(space!=null)space.freshInteractorType(c);
                 };

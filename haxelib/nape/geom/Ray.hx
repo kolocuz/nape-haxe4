@@ -386,7 +386,7 @@ class Ray{
             throw "Error: Ray::fromSegment::end is null";
         }
         #end
-        var dir=end.sub(start,true);
+        var dir=Vec2.get(end.x-start.x,end.y-start.y,true);
         var ret=new Ray(start,dir);
         ret.maxDistance=Math.sqrt(ZPP_VecMath.vec_dsq(start.x,start.y,end.x,end.y));
         ({

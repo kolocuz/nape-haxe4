@@ -609,7 +609,7 @@ class CollisionArbiter extends Arbiter{
             #if(!NAPE_RELEASE_BUILD)
             if((elasticity!=elasticity))throw "Error: CollisionArbiter::"+"elasticity"+" cannot be NaN";
             if(elasticity<0)throw "Error: CollisionArbiter::"+"elasticity"+" cannot be negative";
-            if("elasticity"=="restitution"&&elasticity>1)throw "Error: CollisionArbiter::restitution cannot be greater than 1";
+            if(elasticity>1)throw "Error: CollisionArbiter::restitution cannot be greater than 1";
             #end
             var colarb=zpp_inner.colarb;
             colarb.restitution=elasticity;

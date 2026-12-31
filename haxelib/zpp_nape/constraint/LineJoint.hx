@@ -202,7 +202,7 @@ class ZPP_LineJoint extends ZPP_Constraint{
                 #end
             };
             if(b==b1)return Vec3.get(-jx,-jy,(scale*cx1*jy-dot1*jx));
-            else return Vec3.get(jx,jy,(scale*cx1*jy-dot1*jx));
+            else return Vec3.get(jx,jy,(dot2*jx-scale*cx2*jy));
         }
         else return Vec3.get(0,0,0);
     }
@@ -1350,7 +1350,7 @@ class ZPP_LineJoint extends ZPP_Constraint{
             if(k>Config.epsilon){
                 k=0.8/k;
                 var Jx:Float=k*(ny*Ex-scale*nx*Ey);
-                var Jy:Float=k*(nx*Ex*scale-ny*Ex);
+                var Jy:Float=k*(nx*Ex*scale-ny*Ey);
                 {
                     #if(NAPE_ASSERT&&!NAPE_RELEASE_BUILD)
                     var res={

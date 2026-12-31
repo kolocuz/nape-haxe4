@@ -385,7 +385,7 @@ class WeldJoint extends Constraint{
         var ret=new MatMN(3,1);
         ret.setx(0,0,zpp_inner_zn.jAccx);
         ret.setx(1,0,zpp_inner_zn.jAccy);
-        ret.setx(1,0,zpp_inner_zn.jAccz);
+        ret.setx(2,0,zpp_inner_zn.jAccz);
         return ret;
     }
     /**

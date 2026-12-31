@@ -956,7 +956,8 @@ class Vec2{
         }
         #end
         var normal=this.copy(true).normalise();
-        var ret=vec.sub(normal.muleq(2*normal.dot(vec)),weak);
+        var dot=normal.x*vec.x+normal.y*vec.y;
+        var ret=vec.sub(normal.muleq(2*dot),weak);
         ({
             if(({
                 vec.zpp_inner.weak;

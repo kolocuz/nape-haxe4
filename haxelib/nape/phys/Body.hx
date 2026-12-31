@@ -1044,7 +1044,7 @@ class Body extends Interactor{
     #if nape_swc@:isVar #end
     public var gravMassMode(get,set):GravMassMode;
     inline function get_gravMassMode():GravMassMode{
-        return[GravMassMode.DEFAULT,GravMassMode.FIXED,GravMassMode.SCALED][zpp_inner.massMode];
+        return[GravMassMode.DEFAULT,GravMassMode.FIXED,GravMassMode.SCALED][zpp_inner.gravMassMode];
     }
     inline function set_gravMassMode(gravMassMode:GravMassMode):GravMassMode{
         {

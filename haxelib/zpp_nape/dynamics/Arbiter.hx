@@ -1048,7 +1048,7 @@ class ZPP_FluidArbiter extends ZPP_Arbiter{
                 wMass=0.0;
                 agamma=0.0;
             }
-            var vrnx:Float=(b2.velx+b2.kinvelx-r2y*(b2.angvel+b2.kinangvel))-(b1.velx+b1.kinvelx-r1y*(b2.angvel+b2.kinangvel));
+            var vrnx:Float=(b2.velx+b2.kinvelx-r2y*(b2.angvel+b2.kinangvel))-(b1.velx+b1.kinvelx-r1y*(b1.angvel+b1.kinangvel));
             var vrny:Float=(b2.vely+b2.kinvely+r2x*(b2.angvel+b2.kinangvel))-(b1.vely+b1.kinvely+r1x*(b1.angvel+b1.kinangvel));
             {
                 #if(NAPE_ASSERT&&!NAPE_RELEASE_BUILD)
